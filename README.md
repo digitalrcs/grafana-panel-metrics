@@ -72,3 +72,7 @@ The plugin does not send telemetry, issue data queries, persist observations, or
 Maintained by DigitalRCS under Apache-2.0. Support is provided through [GitHub issues](https://github.com/digitalrcs/grafana-panel-metrics/issues), not by Grafana Labs. Please sanitize dashboard exports and omit credentials and customer data. See [contribution guidance](https://github.com/digitalrcs/grafana-panel-metrics/blob/main/CONTRIBUTING.md), [security reporting](https://github.com/digitalrcs/grafana-panel-metrics/blob/main/SECURITY.md), and [release readiness](https://github.com/digitalrcs/grafana-panel-metrics/blob/main/docs/PUBLICATION.md).
 
 This project is a public review candidate. A public repository or release does not mean Grafana catalog approval, a public signature, or Grafana Cloud availability.
+
+## Versioned documentation
+
+Read the [plugin documentation](catalog-docs/index.md). To preview or maintain it, follow the [documentation maintenance guide](catalog-docs/README.md).

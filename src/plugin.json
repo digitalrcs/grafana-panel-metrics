@@ -4,12 +4,7 @@
   "name": "Panel Metrics",
   "id": "digitalrcs-panelmetrics-panel",
   "info": {
-    "keywords": [
-      "panel",
-      "performance",
-      "timing",
-      "metrics"
-    ],
+    "keywords": ["panel", "performance", "timing", "metrics"],
     "description": "Observe dashboard panel query duration, live loading states, execution summaries and source-group comparisons.",
     "author": {
       "name": "DigitalRCS"
@@ -45,5 +40,6 @@
     "grafanaDependency": ">=13.1.8",
     "plugins": []
   },
-  "skipDataQuery": true
+  "skipDataQuery": true,
+  "docsPath": "catalog-docs"
 }
