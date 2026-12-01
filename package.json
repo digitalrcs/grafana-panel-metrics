@@ -2,7 +2,7 @@
   "name": "digitalrcs-panelmetrics-panel",
   "version": "1.0.0",
   "scripts": {
-    "build": "webpack -c ./.config/webpack/webpack.config.ts --env production",
+    "build": "webpack -c ./.config/webpack/webpack.config.ts --env production && npm run docs:build && npm run docs:validate:dist",
     "dev": "webpack -w -c ./.config/webpack/webpack.config.ts --env development",
     "test": "jest --watch --onlyChanged",
     "test:ci": "jest --passWithNoTests --maxWorkers 4",
@@ -12,12 +12,17 @@
     "e2e": "playwright test",
     "server": "docker compose up --build",
     "sign": "sign-plugin",
-    "package": "python scripts/package.py"
+    "package": "python scripts/package.py",
+    "docs:serve": "plugin-docs-cli serve --port 3101 --reload",
+    "docs:validate": "plugin-docs-cli validate",
+    "docs:build": "plugin-docs-cli build",
+    "docs:validate:dist": "plugin-docs-cli validate --dist"
   },
   "author": "DigitalRCS",
   "license": "Apache-2.0",
   "devDependencies": {
     "@grafana/eslint-config": "^10.0.0",
+    "@grafana/plugin-docs-cli": "^1.1.0",
     "@grafana/plugin-e2e": "^4.0.0",
     "@grafana/sign-plugin": "^4.0.0",
     "@grafana/tsconfig": "^2.2.0",
@@ -73,8 +78,8 @@
     "@grafana/data": "13.2.4",
     "@grafana/i18n": "13.2.4",
     "@grafana/runtime": "13.2.4",
-    "@grafana/ui": "13.2.4",
     "@grafana/schema": "13.2.4",
+    "@grafana/ui": "13.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
